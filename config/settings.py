@@ -10,6 +10,9 @@ NVIDIA_API_KEY = os.getenv("NVIDIA_API_KEY")
 
 # PINECONE_INDEX_NAME = "rag-qa-system"
 
-EMBEDDING_MODEL = "nemotron-3-embed-1b"
+EMBEDDING_MODEL = os.getenv(
+    "NVIDIA_EMBEDDING_MODEL",
+    "nvidia/nemotron-3.5-embed-1b",
+)
 
 TOP_K = 5
