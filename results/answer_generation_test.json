@@ -1,0 +1,107 @@
+[
+  {
+    "id": "5a7a06935542990198eaf050",
+    "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+    "actual_answer": "Arthur's Magazine",
+    "retrieved_document_ids": [
+      "26",
+      "34",
+      "35",
+      "1389",
+      "1435",
+      "3009",
+      "1440",
+      "3031",
+      "1431",
+      "3016"
+    ],
+    "retrieved_context": "[Document 1]\nArthur's Magazine (1844–1846) was an American literary periodical published in Philadelphia in the 19th century.\n\n[Document 2]\nFirst for Women is a woman's magazine published by Bauer Media Group in the USA.\n\n[Document 3]\nThe magazine was started in 1989.\n\n[Document 4]\nThe first women's magazine was published in Malaysia in 1932.\n\n[Document 5]\nIn 1898 the first women's magazine was published in China.\n\n[Document 6]\nGolf Magazine is a monthly golf magazine owned by \"Time Inc.\" It was started in April, 1959 by Universal Publishing and Distributing, who sold it to Times Mirror in 1972.\n\n[Document 7]\nEsquire\" is the first international men's magazine which entered into the magazine market in China in 1999.\n\n[Document 8]\nThe magazine started in 1950, and was sold to The New York Times Company in 1969.\n\n[Document 9]\nBe Love is a Japanese manga magazine targeting women published by Kodansha.\n\n[Document 10]\nOriginally it was an arts and opinion magazine focused exclusively on Venezuelan culture for Venezuelans living in the United States.",
+    "agent_answer": "Arthur's Magazine.",
+    "status": "success",
+    "error": null
+  },
+  {
+    "id": "5a879ab05542996e4f30887e",
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "actual_answer": "Delhi",
+    "retrieved_document_ids": [
+      "74",
+      "52",
+      "50",
+      "76",
+      "64",
+      "79",
+      "2173",
+      "62",
+      "75",
+      "55"
+    ],
+    "retrieved_context": "[Document 1]\nThe Oberoi Group is a hotel company with its head office in Delhi.\n\n[Document 2]\nThe Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.\n\n[Document 3]\nThe complex has two towers that comprises a hotel and the Airlangga Apartment respectively.\n\n[Document 4]\nFuture Fibre Technologies (FFT) is a fiber optic sensing technologies company based in Melbourne, Australia, with its US head office in Mountain View, California, Middle East head office in Dubai, Indian head office in New Delhi and European head office in London.\n\n[Document 5]\nRai Bahadur Mohan Singh Oberoi (15 August 1898 – 3 May 2002) was an Indian hotelier, the founder and chairman of Oberoi Hotels & Resorts, India's second-largest hotel company, with 35 hotels in India, Sri Lanka, Nepal, Egypt, Australia and Hungary.\n\n[Document 6]\nHotel Company is the regiment's specialty company.\n\n[Document 7]\nThe Hakone Tozan Railway (箱根登山鉄道 , Hakone Tozan Tetsudō ) is a private railway company in Japan, part of the Odakyu Group.\n\n[Document 8]\nThe hotel's sale in 1956 from the Eppley chain to the Sheraton Corporation was part of the second largest hotel sale in United States history.\n\n[Document 9]\nFounded in 1934, the company owns and/or operates 30+ luxury hotels and two river cruise ships in six countries, primarily under its Oberoi Hotels & Resorts and Trident Hotels brands.\n\n[Document 10]\nNakuul Mehta, Kunal Jaisingh and Leenesh Mattoo respectively portray Shivaay, Omkara and Rudra, the three heirs of the Oberoi family.",
+    "agent_answer": "Delhi",
+    "status": "success",
+    "error": null
+  },
+  {
+    "id": "5a8d7341554299441c6b9fe5",
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+    "actual_answer": "President Richard Nixon",
+    "retrieved_document_ids": [
+      "113",
+      "97",
+      "131",
+      "137",
+      "93",
+      "99",
+      "101",
+      "89",
+      "95",
+      "105"
+    ],
+    "retrieved_context": "[Document 1]\nMilhouse Mussolini van Houten is a fictional character featured in the animated television series \"The Simpsons\", voiced by Pamela Hayden, and created by Matt Groening who named the character after President Richard Nixon's middle name.\n\n[Document 2]\nHe named the character after his mother Margaret Groening.\n\n[Document 3]\nHe named the character after his father, Homer Groening.\n\n[Document 4]\nGroening created a dysfunctional family and named the characters after members of his own family, substituting Bart for his own name.\n\n[Document 5]\nMarjorie Jacqueline \"Marge\" Simpson (née Bouvier) is a fictional character in the American animated sitcom \"The Simpsons\" and part of the eponymous family.\n\n[Document 6]\nBartholomew JoJo \"Bart\" Simpson is a fictional character in the American animated television series \"The Simpsons\" and part of the Simpson family.\n\n[Document 7]\nCartoonist Matt Groening created and designed Bart while waiting in the lobby of James L. Brooks' office.\n\n[Document 8]\nCartoonist Matt Groening created and designed her while waiting to meet James L. Brooks.\n\n[Document 9]\nMarge was created and designed by cartoonist Matt Groening while he was waiting in the lobby of James L. Brooks' office.\n\n[Document 10]\nAllison Beth \"Allie\" Goertz (born March 2, 1991) is an American musician.",
+    "agent_answer": "President Richard Nixon’s middle name.",
+    "status": "success",
+    "error": null
+  },
+  {
+    "id": "5a82171f5542990a1d231f4a",
+    "question": "What nationality was James Henry Miller's wife?",
+    "actual_answer": "American",
+    "retrieved_document_ids": [
+      "176",
+      "167",
+      "174",
+      "872",
+      "1772",
+      "166",
+      "159",
+      "175",
+      "162",
+      "158"
+    ],
+    "retrieved_context": "[Document 1]\nJames Henry Miller (born 30 May 1919) is a former Australian rules footballer in the Victorian Football League (VFL).\n\n[Document 2]\nJames Henry Miller (25 January 1915 – 22 October 1989), better known by his stage name Ewan MacColl, was an English folk singer, songwriter, communist, labour activist, actor, poet, playwright and record producer.\n\n[Document 3]\nJune Miller (January 7 or 28, 1902 – February 1, 1979) was the much-written-about second wife of Henry Miller.\n\n[Document 4]\nGeorge Henry Williams (March 26, 1823April 4, 1910) was an American judge and politician.\n\n[Document 5]\nPauline Henry (born in Jamaica) with Mike Peden and James Locke from Edinburgh, in Scotland.\n\n[Document 6]\nJames Henry Deakin (1851 – 8 November 1881) was a British Conservative politician, the son of Col. James Henry Deakin, a Manchester merchant.\n\n[Document 7]\n It was won by the Conservative candidate James Henry Deakin (junior).\n\n[Document 8]\nJames Henry Robert Innes-Ker, 7th Duke of Roxburghe (5 September 1839 – 23 October 1892), became Duke of Roxburghe on the death of his father, James Henry Robert Innes-Ker, 6th Duke of Roxburghe.\n\n[Document 9]\nIt features Nin's relationships with writer Henry Miller, his wife June Miller, the psychoanalyst Otto Rank, her father Joaquín Nin, and her husband Hugh Parker Guiler.\n\n[Document 10]\n The byelection was fought due to the void Election of the incumbent Conservative MP, James Henry Deakin (senior).",
+    "agent_answer": "The answer cannot be determined from the provided context.",
+    "status": "success",
+    "error": null
+  },
+  {
+    "id": "5a84dd955542997b5ce3ff79",
+    "question": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?",
+    "actual_answer": "alcohol",
+    "retrieved_document_ids": [
+      "214",
+      "177",
+      "184",
+      "187",
+      "194",
+      "178",
+      "210",
+      "224",
+      "218",
+      "220"
+    ],
+    "retrieved_context": "[Document 1]\nIt is slightly soluble in water, and soluble in many organic solvents.\n\n[Document 2]\nCadmium chloride is a white crystalline compound of cadmium and chlorine, with the formula CdCl.\n\n[Document 3]\nIt is soluble in water and slightly soluble in ethanol.\n\n[Document 4]\nIt is practically insoluble in water, freely soluble in dichloromethane and in dioxan, sparingly soluble in ether and slightly soluble in methyl alcohol.\n\n[Document 5]\nIt is slightly soluble in water, but very soluble in ethanol and ether.\n\n[Document 6]\nIt is a hygroscopic solid that is highly soluble in water and slightly soluble in alcohol.\n\n[Document 7]\nIt has the form of a colorless to pale yellow liquid that is only slightly soluble in water (20 ppm) but highly soluble in organic solvents.\n\n[Document 8]\nChloride salts such as sodium chloride are often very soluble in water.\n\n[Document 9]\nThere is also another related chloride of gold, gold(I) chloride (AuCl).\n\n[Document 10]\nGold(III) chloride is very hygroscopic and highly soluble in water as well as ethanol.",
+    "agent_answer": "",
+    "status": "failed",
+    "error": "ValueError: The model returned empty answer content. Finish reason: length"
+  }
+]

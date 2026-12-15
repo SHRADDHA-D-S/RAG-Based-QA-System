@@ -1,0 +1,17 @@
+{
+    "total_questions": 100,
+    "completed_questions": 100,
+    "retrieval_method": "Hybrid RRF",
+    "top_k": 10,
+    "average_metrics": {
+        "recall@1": 0.27949999999999997,
+        "precision@1": 0.65,
+        "recall@3": 0.48966666666666653,
+        "precision@3": 0.39333333333333337,
+        "recall@5": 0.6299999999999999,
+        "precision@5": 0.30199999999999966,
+        "recall@10": 0.7814999999999998,
+        "precision@10": 0.18999999999999984
+    },
+    "elapsed_seconds": 299.67
+}
